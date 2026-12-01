@@ -54,6 +54,30 @@ decision-escalation rule above. Agreed with Yue on 2026-11-16.
    and ask instead — mislabeling a reference as settled is worse than one
    extra question would have been.
 
+## Progress log to Notion (do this every session)
+
+This applies across Yue's whole project portfolio, same scope as the two
+rules above — it lives here for the same reason. Agreed with Yue on
+2026-12-01.
+
+Before you end a session, or when Yue says "wrap up", update Notion so his
+planning assistant can pick up from there:
+
+1. Find the right page with the Notion connector:
+   - NamNamScore work -> "NamNamScore roadmap"
+   - Idea collector work -> the idea collector page
+   - Anything else -> "Product & brand roadmap"
+2. Add a dated entry at the top of a "Progress log" section
+   (create the section if it is missing). Keep it under 8 lines:
+   - Date (YYYY-MM-DD)
+   - What changed: features, merges, deploys, with PR or commit links
+   - Current status: what works now
+   - Blocked on: what stops the next step, and who has to act
+   - Next step: the one thing to do next
+3. Update the page's status line if it changed.
+4. Never paste secrets, API keys, tokens or .env values into Notion.
+5. Tell Yue in one line which page you updated.
+
 ## Project page
 
 Planning, priorities (P0/P1/etc.), and status updates for this project live on
